@@ -1,0 +1,213 @@
+/* Global Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #121212; /* Dark Theme */
+    color: #ffffff; /* White Text */
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Heading Styles */
+h1 {
+    color: #388E3C; /* Green Accent */
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #FF9800; /* Orange Accent */
+}
+
+/* Button Styles */
+button {
+    background-color: #4CAF50; /* Green */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #388E3C; /* Darker Green */
+}
+
+/* Search Bar */
+.searchSection {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#searchBox {
+    padding: 10px;
+    width: 250px;
+    border: 2px solid #4CAF50;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.process-container {
+    width: 80%;
+    margin-left: 130px;
+    height: 400px; 
+    overflow-y: auto; /* Enables scrolling */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 10px;
+    background-color: #1e1e1e;
+    border-radius: 10px;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+th {
+    background-color: #4CAF50;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Graph Section */
+.graph {
+    display: flex;
+    /* justify-content: center;  */
+    gap: 10%;
+   margin-top: 30px;
+    width: 90%;
+}
+
+.cpugraph, .memorygraph {
+    color: white;
+    background-color: #1e1e1e;
+    height: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+}
+
+#cpuChart, #memoryChart {
+    color: white;
+    height: 600px;
+    width: 600px;
+}
+
+.other {
+    display: flex;
+    justify-content: space-around;
+    /* width: 90%; */
+    /* flex-wrap: wrap; */
+    margin-top: 30px;
+}
+
+/* Card Layouts */
+.diskdiv, .networkdiv, .memorydiv {
+    background-color: #1e1e1e;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+}
+/* === Button Enhancements === */
+button {
+    background: linear-gradient(135deg, #4CAF50, #2E7D32); /* Gradient Green */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #388E3C, #1B5E20); /* Darker Green */
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(76, 175, 80, 0.5);
+}
+
+/* === Table Row Hover Effect === */
+tr:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transition: 0.3s;
+}
+
+/* === Memory & CPU Graphs Styling === */
+.cpugraph, .memorygraph {
+    position: relative;
+    transition: 0.3s;
+}
+
+.cpugraph:hover, .memorygraph:hover {
+    transform: scale(1.03); /* Slight zoom effect */
+    box-shadow: 0 6px 15px rgba(255, 255, 255, 0.15);
+}
+
+/* === Stylish Cards for System Information === */
+.diskdiv, .networkdiv, .memorydiv {
+    background: linear-gradient(135deg, #1e1e1e, #252525);
+    transition: 0.3s;
+    border-left: 4px solid #FF9800; /* Orange Accent */
+}
+
+.diskdiv:hover, .networkdiv:hover, .memorydiv:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 15px rgba(255, 152, 0, 0.4); /* Orange Glow */
+}
+
+/* === Responsive Design === */
+@media screen and (max-width: 768px) {
+    .graph, .other {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .process-container {
+        width: 95%;
+    }
+
+    button {
+        width: 100%;
+        padding: 15px;
+    }
+}
+
+/* === Loading Animation === */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1, h2, button, .graph, .process-container, .other {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+
